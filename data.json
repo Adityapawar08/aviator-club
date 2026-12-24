@@ -1,0 +1,12 @@
+{
+  "users": {
+    "aditya": {
+      "username": "aditya",
+      "salt": "8b034040e80180b707df9363bfc1d3a7",
+      "passwordHash": "5f3e85b21a091a01f42e52fd080b9cd9263226d378fa19ba0cf1d6818819d610fceffa5cbeab1675f141ca0fd774e6460919463fe20b35daa10cedbdd30435ed",
+      "balance": 10516,
+      "createdAt": 1798103067151,
+      "bets": {}
+    }
+  }
+}
